@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: clothingstore
+  profiles:
+    active: local
